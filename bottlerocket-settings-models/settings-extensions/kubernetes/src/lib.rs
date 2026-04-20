@@ -102,6 +102,7 @@ pub struct KubernetesSettingsV1 {
     hostname_override: ValidLinuxHostname,
     ids_per_pod: KubernetesIdsPerPodValue,
     max_parallel_image_pulls: i32,
+    feature_gates: HashMap<SingleLineString, bool>,
 }
 
 type Result<T> = std::result::Result<T, Infallible>;
